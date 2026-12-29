@@ -1,0 +1,5 @@
+# os artifacts
+.DS_Store
+
+# log files
+*.log
